@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+outputs/
+models/
+*.safetensors
+*.part_*
+SHA256SUMS
+.env
+.DS_Store
