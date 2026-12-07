@@ -1,7 +1,7 @@
 # Media
 
-Put your demo here as `demo.gif` (or link a video), then remove the comment around the
-image line at the top of the main README.
+`demo.svg` is the animation at the top of the main README.
+To show your own robot, add a GIF here and link it in the README.
 
 Rules for public media:
 - No company logos, badges, screens, people or building in view.
