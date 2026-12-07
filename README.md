@@ -3,9 +3,7 @@
 **Run a fine-tuned π0.5 robot policy (LeRobot) on a Jetson AGX Orin with JetPack 6.**
 A general, step-by-step template: fine-tune π0.5 on your own robot data in the cloud, then deploy it on the Jetson next to your robot.
 
-<!-- VIDEO: replace with your own GIF or video (no lab, people or company logos in view)
-<p align="center"><img src="media/demo.gif" width="640" alt="π0.5 running on a Jetson, robot doing a pick-and-place task"></p>
--->
+<p align="center"><img src="media/demo.svg" width="760" alt="How the guide works: record demos, train π0.5 in the cloud, copy the model, run it on the Jetson, send actions to the robot"></p>
 
 ![JetPack 6](https://img.shields.io/badge/JetPack-6%20(L4T%20R36)-76B900?logo=nvidia&logoColor=white)
 ![LeRobot](https://img.shields.io/badge/LeRobot-0.7-FF9D00)
